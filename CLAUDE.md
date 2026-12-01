@@ -51,7 +51,9 @@ URLs follow the navigation hierarchy: `/section/subsection/article-slug`. The fo
 
 ## Multilingual
 
-All articles exist in 3 languages: EN (root), ES (`es/`), PT (`pt/`). Changes to structure or content should be applied to all 3.
+**CRITICAL: English first, translations only after approval.** Always write the English version first and show it to the user. Do not create or edit ES or PT content, or add ES/PT entries to `docs.json`, until the user approves the English version. Once it is approved, apply the same changes to both ES and PT.
+
+All articles exist in 3 languages: EN (root), ES (`es/`), PT (`pt/`). After approval, changes to structure or content must be applied to all 3.
 
 ## Mintlify Components
 

@@ -185,6 +185,15 @@
             ]
           },
           {
+            "group": "Developer APIs",
+            "icon": "code",
+            "expanded": true,
+            "pages": [
+              "tests-api",
+              "javascript-sdk"
+            ]
+          },
+          {
             "group": "Pricing & Account",
             "icon": "credit-card",
             "expanded": true,
@@ -368,6 +377,15 @@
             ]
           },
           {
+            "group": "APIs para Desarrolladores",
+            "icon": "code",
+            "expanded": true,
+            "pages": [
+              "es/tests-api",
+              "es/javascript-sdk"
+            ]
+          },
+          {
             "group": "Precios y Cuenta",
             "icon": "credit-card",
             "expanded": true,
@@ -548,6 +566,15 @@
                   "pt/latex-math-equations"
                 ]
               }
+            ]
+          },
+          {
+            "group": "APIs para Desenvolvedores",
+            "icon": "code",
+            "expanded": true,
+            "pages": [
+              "pt/tests-api",
+              "pt/javascript-sdk"
             ]
           },
           {

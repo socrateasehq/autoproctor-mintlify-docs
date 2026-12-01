@@ -1,0 +1,56 @@
+---
+title: "Tests API"
+description: "Vea qué puede hacer con la Tests API de AutoProctor y qué plan necesita: llevar los resultados a sus propias herramientas, encontrar intentos para revisar y gestionar sus exámenes."
+---
+
+<Note>
+La Tests API funciona con los exámenes que usted crea en AutoProctor. Para agregar supervisión a los exámenes de **su propio sitio web**, consulte [SDK de JavaScript](/es/javascript-sdk).
+</Note>
+
+La **Tests API** permite que su propio software haga lo que usted hace en el panel de AutoProctor, como obtener resultados o cerrar un examen. Su desarrollador puede encontrar los pasos de configuración en la [documentación para desarrolladores de la Tests API](https://www.autoproctor.co/developers/docs/tests-api) (en inglés).
+
+## Qué Puede Lograr
+
+| Objetivo | Cómo ayuda la Tests API |
+|---|---|
+| **Llevar los resultados a sus propias herramientas** | Envíe los Puntajes de Confianza, los tiempos y los datos de los candidatos a su propio software. Los cuestionarios Socratease también incluyen la calificación |
+| **Revisar primero los intentos correctos** | Ordene los intentos por Puntaje de Confianza, vea cuántas veces ocurrió cada infracción y abra el informe desde un enlace |
+| **Dejar que un asistente de IA analice los resultados** | Haga preguntas como "¿Qué intentos de la semana pasada tuvieron los Puntajes de Confianza más bajos?" |
+| **Seguir exámenes e intentos** | Vea todos sus exámenes y cuántos candidatos comenzaron y terminaron cada uno |
+| **Gestionar exámenes en bloque** | Cierre, reabra u oculte exámenes, o elimine los que estén cerrados |
+| **Eliminar intentos antiguos** | Elimine permanentemente intentos con sus fotos, capturas de pantalla y grabaciones |
+| **Controlar sus créditos** | Consulte su plan, sus créditos restantes y los intentos y créditos usados cada mes |
+
+Puede acceder a los mismos exámenes que en su panel, incluidos aquellos en los que usted es [colaborador](/es/add-collaborators).
+
+<Warning>
+La eliminación de un examen o de un intento no se puede deshacer y no devuelve créditos. Al eliminar un examen también se eliminan todos sus intentos, para todos sus administradores.
+</Warning>
+
+## Qué No Puede Hacer
+
+| Si quiere | Use en su lugar |
+|---|---|
+| Crear un examen | [Panel de AutoProctor](/es/create-proctored-exam) |
+| Cambiar la supervisión, el temporizador u otros ajustes del examen | **Settings** (configuración) del examen en el panel |
+| Agregar o quitar colaboradores | [Agregar Colaboradores](/es/add-collaborators) |
+| Cambiar la facturación o el equipo | Panel de AutoProctor |
+
+## Qué Plan Necesita
+
+La Tests API forma parte del plan **Elite**.
+
+| Plan | Tests API |
+|---|---|
+| Standard | No |
+| Premium | No |
+| **Elite** | Sí |
+
+Si pertenece a un [equipo](/es/what-is-a-team), se aplica el plan del equipo. El acceso se detiene si su plan termina, si cambia a uno inferior o si su saldo de créditos es negativo, y vuelve cuando eso se resuelve. Consulte la [Página de Precios](https://www.autoproctor.co/pricing/) para conocer los precios actuales.
+
+## Recursos Relacionados
+
+- [SDK de JavaScript](/es/javascript-sdk) - Agregue supervisión a los exámenes de su propio sitio web
+- [Funciones del Plan Elite](/es/elite-plan-features) - Otras funciones del plan Elite
+- [Comparación de Funciones por Plan](/es/feature-comparison) - Compare Standard, Premium y Elite
+- [Puntaje de Confianza](/es/what-is-trust-score) - Cómo se calcula el puntaje

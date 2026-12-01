@@ -1,0 +1,58 @@
+---
+title: "SDK de JavaScript"
+description: "Vea qué puede hacer con el SDK de JavaScript de AutoProctor y qué plan necesita para agregar supervisión a los exámenes de su propio sitio web."
+---
+
+<Note>
+El SDK de JavaScript funciona con los exámenes de su propio sitio web. Para gestionar los exámenes que crea **en AutoProctor** y obtener sus resultados, consulte [Tests API](/es/tests-api).
+</Note>
+
+El **SDK de JavaScript** agrega la supervisión de AutoProctor a los exámenes de su propio sitio web, para que los candidatos no tengan que usar otra plataforma. Su plataforma conserva las preguntas y respuestas. Su desarrollador puede encontrar los pasos de configuración en la [documentación del SDK](https://www.autoproctor.co/developers/docs/sdk) (en inglés).
+
+## Qué Puede Lograr
+
+| Objetivo | Cómo ayuda el SDK |
+|---|---|
+| **Detectar comportamientos sospechosos** | Detecte ruido, ausencia de rostro o varios rostros, cambios de pestaña, teléfonos móviles y el mismo intento abierto en otro lugar |
+| **Prevenir trampas** | Exija la pantalla completa, bloquee copiar y pegar, y bloquee monitores adicionales |
+| **Confirmar quién realizó el examen** | Verifique documentos de identidad y detecte si otra persona toma el lugar del candidato |
+| **Ver el entorno del candidato** | Use el teléfono del candidato como segunda cámara |
+| **Reproducir el intento** | Reproduzca las acciones en la página del examen o grabe al candidato en video |
+| **Mostrar resultados en su sitio web** | Muestre cada informe de supervisión y una tabla con todos los intentos, o lleve los datos a su propio sistema |
+| **Adaptarlo a su marca** | Use sus propios colores en los diálogos del candidato y en los informes |
+
+<Tip>
+Realice el [examen de demostración](https://www.autoproctor.co/tests/bj0yv14Ufu/) para ver la supervisión como la ve un candidato.
+</Tip>
+
+## Qué Plan Necesita
+
+Puede probar el SDK con **25 créditos gratis** al registrarse en el [portal para desarrolladores](https://www.autoproctor.co/developers/register/). Después, necesita el plan **Elite**.
+
+| Plan | SDK de JavaScript |
+|---|---|
+| Standard | No |
+| Premium | No |
+| **Elite** | Sí |
+
+## Cuánto Cuesta en Créditos
+
+Estos son los créditos por cada intento de examen en el plan Elite:
+
+| Función | Créditos por intento |
+|---|---|
+| Supervisión estándar | 1 |
+| Verificación de documento de identidad | +4 |
+| Detección de suplantación | +4 |
+| Dispositivo auxiliar | +4 |
+| Grabación de sesión | +4 |
+| Grabación del candidato | +15 |
+
+Las cuatro funciones de +4 cuestan 12 créditos en lugar de 16 cuando se usan juntas. Sus créditos gratis usan tarifas más bajas. Consulte [Pricing & Credits](https://www.autoproctor.co/developers/docs/sdk/getting-started/pricing) para ver todas las tarifas.
+
+## Recursos Relacionados
+
+- [Tests API](/es/tests-api) - Gestione sus exámenes de AutoProctor y obtenga sus resultados
+- [Funciones del Plan Elite](/es/elite-plan-features) - Otras funciones del plan Elite
+- [Supervisión Avanzada](/es/enhanced-proctoring) - Qué hacen las funciones de identidad y grabación
+- [Concurrencia](/es/max-simultaneous-candidates#usuarios-del-sdk) - Cuántos candidatos pueden comenzar a la vez

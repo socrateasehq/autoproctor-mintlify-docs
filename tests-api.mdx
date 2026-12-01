@@ -1,0 +1,56 @@
+---
+title: "Tests API"
+description: "See what you can do with the AutoProctor Tests API and which plan you need: pull results into your own tools, find attempts to review, and manage your tests."
+---
+
+<Note>
+The Tests API works with tests you create in AutoProctor. To add proctoring to tests on **your own website**, see [JavaScript SDK](/javascript-sdk).
+</Note>
+
+The **Tests API** lets your own software do what you do in the AutoProctor dashboard, such as pulling results or closing a test. Your developer can find the setup steps in the [Tests API developer docs](https://www.autoproctor.co/developers/docs/tests-api).
+
+## What You Can Achieve
+
+| Goal | How the Tests API helps |
+|---|---|
+| **Bring results into your own tools** | Send Trust Scores, timing and candidate details to your own software. Socratease quizzes also include the quiz score |
+| **Review the right attempts first** | Sort attempts by Trust Score, see how many times each violation occurred, and open the report from a link |
+| **Let an AI assistant go through results** | Ask questions such as "Which attempts last week had the lowest Trust Scores?" |
+| **Track tests and attempts** | See all your tests and how many candidates started and finished each one |
+| **Manage tests in bulk** | Close, reopen or hide tests, or delete closed ones |
+| **Clean up old attempts** | Permanently delete attempts and their photos, screenshots and recordings |
+| **Watch your credits** | Check your plan, remaining credits, and the attempts and credits used each month |
+
+You can reach the same tests as in your dashboard, including those where you are a [collaborator](/add-collaborators).
+
+<Warning>
+Deleting a test or an attempt cannot be undone and gives no credits back. Deleting a test also removes all its attempts, for every admin on it.
+</Warning>
+
+## What You Cannot Do
+
+| You want to | Use instead |
+|---|---|
+| Create a test | [AutoProctor dashboard](/create-proctored-exam) |
+| Change proctoring, timer or other test settings | The test's **Settings** in the dashboard |
+| Add or remove collaborators | [Adding Collaborators](/add-collaborators) |
+| Change billing or team settings | AutoProctor dashboard |
+
+## Which Plan You Need
+
+The Tests API is part of the **Elite** plan.
+
+| Plan | Tests API |
+|---|---|
+| Standard | No |
+| Premium | No |
+| **Elite** | Yes |
+
+If you are on a [team](/what-is-a-team), the team's plan applies. Access stops if your plan ends, is downgraded or your credit balance goes negative, and returns once that is fixed. See the [Pricing Page](https://www.autoproctor.co/pricing/) for current prices.
+
+## Related Resources
+
+- [JavaScript SDK](/javascript-sdk) - Add proctoring to tests on your own website
+- [Elite Plan Features](/elite-plan-features) - Other features in the Elite plan
+- [Feature Comparison by Plan](/feature-comparison) - Compare Standard, Premium and Elite
+- [Trust Score](/what-is-trust-score) - How the score is calculated
